@@ -1,0 +1,43 @@
+.imgmain{
+display: grid;
+align-items: center;
+padding: 0px;
+justify-content: center;        
+margin: auto;
+justify-items: center;
+gap: 1rem;
+
+}
+.imgmain .imgcon{
+    border-radius:12px;
+overflow: hidden;
+height: 500px;
+position: relative;
+
+}
+.imgmain .imgcon img{
+   object-fit: cover;
+   width: 100%;
+   height: 100%;
+}
+.icon{
+    position: absolute;
+    z-index: 5;
+   top: 50%;
+    transform: translate(-50%,-50%);
+    background-color: black;
+    opacity: 0.7;
+    color: white;
+    padding: 5px;
+font-weight: 500;
+    width: 20px;
+   cursor: pointer;
+    border-radius: 50%;
+}
+.righticon{
+ 
+    right: 0%;
+}
+.lefticon{
+left: 3%;
+}
